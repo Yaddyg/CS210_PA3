@@ -92,7 +92,7 @@ Network::~Network() {
 bool Network::load(const std::string& fileName) {
     std::ifstream in(fileName);
     if (!in) {
-        std::cerr << "Error: could not open file " << fileName << std::endl;
+        std::cout << "Error: could not open file " << fileName << std::endl;
         return false;
 
     }
@@ -104,7 +104,7 @@ bool Network::load(const std::string& fileName) {
             std::string name, bio;
             splitFirst(rest, name, bio);
             if (index_.count(name) == 1) {
-                std::cout << "Error: " << name << " is listed twice. " << std::endl;
+                std::cout << "Error: " << name << " is listed twice." << std::endl;
                 return false;
             }
             int v = graph_.addVertex();

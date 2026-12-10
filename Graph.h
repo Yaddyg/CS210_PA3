@@ -86,7 +86,7 @@ public:
         numEdges_++;
         return true;
     }
-
+////Done
     // TODO 5: how many neighbors does v have?
     int degree(int v) const {
         if (v < 0 || v >= numVertices_) {
