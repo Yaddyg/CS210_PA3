@@ -1,1 +1,33 @@
-PERSON Me Replace this file with YOUR network. See Section 10 of the assignment.
+PERSON Michael Regional manager, best comedian, everyone's best friend
+PERSON Dwight A.R.M., beet farmer, best salesman
+PERSON Jim Salesman and office prankster
+PERSON Pam Receptionist, artist, office handler
+PERSON Phyllis Quiet saleswoman married to a mob boss
+PERSON Stanley Lazy salesman, anime lover, crossword doer
+PERSON Kevin Accountant with no skills, cookie monster, world's best chili maker
+PERSON Oscar The sane accountant
+PERSON Angela Head of party planning, another accountant
+PERSON Meredith Supplier relations, always up for happy hour
+PERSON Ryan Temp to manager to temp, big ideas with bad execution
+PERSON Kelly Customer service and office gossiper
+PERSON Andy Bad salesman, Cornell grad, anger issues
+PERSON Holly HR rep, mirror personality of Michael
+PERSON Karen Transfer from the Stamford branch
+PERSON Toby The bane of everyone's existence, HR rep
+
+FRIENDS Michael Dwight
+FRIENDS Dwight Jim
+FRIENDS Jim Pam
+FRIENDS Pam Phyllis
+FRIENDS Phyllis Stanley
+FRIENDS Kevin Oscar
+FRIENDS Kevin Angela
+FRIENDS Oscar Meredith
+FRIENDS Angela Meredith
+FRIENDS Kevin Jim
+FRIENDS Ryan Michael
+FRIENDS Ryan Kelly
+FRIENDS Andy Holly
+FRIENDS Holly Karen
+FRIENDS Karen Andy
+FRIENDS Oscar Angela
